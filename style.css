@@ -1,0 +1,12 @@
+body {
+  background: #081b28; height: 10vh; display: grid; place-items: center; font-family: 'Segoe UI', sans-serif;
+}
+
+.btn {
+  position: relative; margin-top: 260px; padding: 16px 40px; font-size: 18px; color: #fff; background: transparent; border: 2px solid #00f0ff; border-radius: 51px; cursor: pointer;
+  overflow: hidden; font-weight: bold; transition: all 0.7s ease-in-out;
+}
+
+.btn:hover{
+    color: #081b28; background: #00f0ff; font-size: 18px; font-weight: bold;
+}
